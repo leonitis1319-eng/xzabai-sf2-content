@@ -13,7 +13,7 @@ xzabai-sf2-content/
         │   └── dev/
         │       └── <development DZ files> # Local-only test files
         │
-        └── SF2Catalog.xml                 # Catalog draft / published metadata
+        └── SF2Catalog.xml                 # Bundle catalog
 ```
 
 ### `shadowfight/data/packss/`
@@ -30,7 +30,16 @@ All `.dz` files are ignored by Git, including both development inputs and releas
 
 ### `shadowfight/data/SF2Catalog.xml`
 
-This is the catalog location. The catalog describes available content and version metadata. The catalog schema and final download URLs must be validated before this file is used by the game.
+The catalog contains only content declarations:
+
+- `Bundles`: available bundle records and their metadata.
+- `Requires`: bundles required by this catalog.
+
+A `Bundle` may specify `Name`, `Url`, `Version`, `ReleaseDate`, `Active`, and `Update`. The optional `Path` attribute identifies a logical asset path, while `MinVersion` can express a minimum compatible game version for optional content.
+
+Runtime/system configuration does **not** belong in this XML. Settings such as the catalog endpoint, request timeout, enable/disable switches, cache behavior, and update policy are owned by the XZABAI native library (`.so`).
+
+The catalog currently contains provisional URLs (`https://semurlainda`). Replace them with verified public Release asset URLs before using it for real downloads.
 
 ## Release naming
 
@@ -83,7 +92,7 @@ The manifest is an audit record for maintainers. The game does not need to downl
 5. Create a new Release with the correct version/platform/revision tag.
 6. Attach the release-ready `.dz` files and `manifest.csv`.
 7. Test a direct download URL.
-8. Update `shadowfight/data/SF2Catalog.xml` only after the catalog schema and asset URLs are confirmed.
+8. Update the `Url` attributes in `shadowfight/data/SF2Catalog.xml` only after the Release assets are published and verified.
 
 Every file published must be content that the project has permission to redistribute.
 
