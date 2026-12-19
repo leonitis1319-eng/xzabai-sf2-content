@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    SF2Catalog.xml
+    Draft catalog location for XZABAI.
+
+    IMPORTANT:
+    This is an initial structural placeholder. Do not point the live game at
+    this file until the catalog schema, bundle records, and Release URLs have
+    been validated.
+-->
+<Catalogs>
+    <Bundles>
+        <!-- Add validated Bundle entries here. -->
+    </Bundles>
+
+    <Requires>
+        <!-- Add required bundle names here. -->
+    </Requires>
+
+    <Versions>
+        <Version Value="2.8.5" />
+        <DataVersion Value="2.8.5.0" />
+    </Versions>
+</Catalogs>
