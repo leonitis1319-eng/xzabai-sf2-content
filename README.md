@@ -41,6 +41,34 @@ Runtime/system configuration does **not** belong in this XML. Settings such as t
 
 The catalog currently contains provisional URLs (`https://semurlainda`). Replace them with verified public Release asset URLs before using it for real downloads.
 
+## DZ preparation tool
+
+Place `prepare_dz_catalog.py` in the repository root and run it from there:
+
+```powershell
+py -3 prepare_dz_catalog.py
+```
+
+The tool reads `shadowfight/data/packss/dev/`, copies the DZ files into
+`shadowfight/data/packss/`, calculates SHA-256 and byte sizes, writes
+`manifest.csv`, and generates `shadowfight/data/SF2Catalog.xml`.
+
+By default, it requires all 14 bundles in `Requires` to be present before
+writing the production catalog. For partial local testing only, run:
+
+```powershell
+py -3 prepare_dz_catalog.py --allow-incomplete
+```
+
+That mode writes `SF2Catalog.preview.xml`, not the production catalog.
+The tool generates URLs for the chosen Release tag but does not upload files.
+Create the Release, attach the prepared DZ assets and manifest, verify a
+download URL, and only then publish the generated catalog.
+
+Default version/tag: `2.8.5` / `sf2-2.8.5-android-r1`.
+For a later publication revision, specify a new tag, for example:
+`--release-tag sf2-2.8.5-android-r2`.
+
 ## Release naming
 
 Use one public Release per game version, platform, and publication revision.
