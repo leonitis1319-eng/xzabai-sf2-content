@@ -34,8 +34,13 @@ google-services.json
 # Android Profiling
 *.hprof
 
-# XZABAI content payloads: publish as GitHub Release assets, not Git commits
+# XZABAI content payloads: never commit DZ files to Git
 *.dz
-/dz/
+
+# Local-only content preparation directories
+/development/dz/
+/development/output/
 /publish/
+/dz/
 /manifest.csv
+/development/manifest.csv
