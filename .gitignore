@@ -40,3 +40,6 @@ google-services.json
 /dz/
 /publish/
 /development/
+
+# Local catalog preview generated for incomplete development tests
+/shadowfight/data/SF2Catalog.preview.xml
