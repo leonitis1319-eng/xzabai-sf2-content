@@ -5,13 +5,39 @@ Distribution repository for authorized Shadow Fight 2 content bundles used by XZ
 ## Repository responsibilities
 
 - Keep release metadata and distribution guidance here.
+- Keep development/test inputs separate from public releases.
 - Publish downloadable `.dz` bundles as **GitHub Release assets**.
 - Keep the live catalog as a normal text file in the repository (planned path: `catalog/updateCatalog.xml`).
 - Do not store large `.dz` files in the Git history.
 
+## Directory layout
+
+```text
+development/
+└── dz/                 # Local-only test/source DZ files (Git-ignored)
+
+publish/
+└── android/            # Local staging copies prepared for an Android release (Git-ignored)
+
+catalog/
+└── updateCatalog.xml   # Public catalog metadata (to be added after its schema is finalized)
+```
+
+The `development/dz/` and `publish/` folders are working directories on the developer's computer. Their `.dz` contents are ignored by Git and are not uploaded to this public repository.
+
+## Development workflow
+
+1. Put test/source `.dz` files in `development/dz/`.
+2. Keep source filenames and original files unchanged.
+3. Generate renamed copies, hashes, sizes, and a manifest for the candidate publication.
+4. Review the copies in `publish/android/`.
+5. Test the candidate files locally before creating a public Release.
+
+Never use a Git commit to publish development/test `.dz` files.
+
 ## Release naming
 
-Use one Release per game version, platform, and publication revision.
+Use one public Release per game version, platform, and publication revision.
 
 Recommended tag:
 
@@ -36,9 +62,11 @@ Example:
 
 The timestamp is the publication timestamp used by the preparation script. Keep the bundle's canonical name in the catalog (for example, `ZONE_1`), even though the downloadable filename is lowercase.
 
-## Release contents
+## Public Release contents
 
-Attach the `.dz` files directly to the Release. Also attach `manifest.csv` containing at least:
+Attach all Android `.dz` files for the same game version and publication revision directly to **one Release**. Do not create a separate Release for each bundle. Attach `manifest.csv` to that same Release.
+
+The manifest should contain at least:
 
 - bundle name;
 - exact asset filename;
@@ -63,10 +91,11 @@ After the catalog schema and URL rules are finalized, the catalog can reference 
 1. Prepare copies of the original `.dz` files; do not rename or delete the source files.
 2. Check every asset filename, byte size, and SHA-256 value.
 3. Confirm each individual asset is below GitHub's 2 GiB per-file Release limit.
-4. Create a new Release with the correct tag.
-5. Attach the `.dz` files and `manifest.csv`.
-6. Test one direct download URL before updating the catalog.
-7. Publish only content that the project has permission to redistribute.
+4. Confirm that the candidate passed development testing.
+5. Create a new public Release with the correct tag.
+6. Attach all intended `.dz` files and `manifest.csv` to that one Release.
+7. Test one direct download URL before updating the catalog.
+8. Publish only content that the project has permission to redistribute.
 
 ## Important
 
