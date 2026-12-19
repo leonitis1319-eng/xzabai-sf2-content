@@ -28,8 +28,14 @@ render.experimental.xml
 *.jks
 *.keystore
 
-# Google Services (e.g. APIs or Firebase)
+# Google Services (e.g., token/config secrets)
 google-services.json
 
 # Android Profiling
 *.hprof
+
+# XZABAI content payloads: publish as GitHub Release assets, not Git commits
+*.dz
+/dz/
+/publish/
+/manifest.csv
