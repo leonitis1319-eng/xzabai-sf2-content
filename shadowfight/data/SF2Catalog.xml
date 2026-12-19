@@ -1,1 +1,35 @@
-https://github.com/leonitis1319-eng/xzabai-sf2-content/releases/download/sf2-2.8.5-dev_dev_android-r1/zone_1_11-04-24_19_12_2026_dev_dev_android.dz
+<?xml version="1.0" encoding="UTF-8"?>
+<Catalogs>
+    <Bundles>
+        <Bundle Name="ZONE_1" ReleaseDate="2612191104" Url="https://github.com/leonitis1319-eng/xzabai-sf2-content/releases/download/sf2-2.8.5-dev_dev_android-r1/zone_1_11-04-24_19_12_2026_dev_dev_android.dz" Version="2.8.5" Active="1" Update="1" />
+        <Bundle Name="ZONE_2" ReleaseDate="2612191104" Url="https://github.com/leonitis1319-eng/xzabai-sf2-content/releases/download/sf2-2.8.5-dev_dev_android-r1/zone_2_11-04-24_19_12_2026_dev_dev_android.dz" Version="2.8.5" Active="1" Update="1" />
+        <Bundle Name="ZONE_3" ReleaseDate="2612191104" Url="https://github.com/leonitis1319-eng/xzabai-sf2-content/releases/download/sf2-2.8.5-dev_dev_android-r1/zone_3_11-04-24_19_12_2026_dev_dev_android.dz" Version="2.8.5" Active="1" Update="1" />
+        <Bundle Name="ZONE_4" ReleaseDate="2612191104" Url="https://github.com/leonitis1319-eng/xzabai-sf2-content/releases/download/sf2-2.8.5-dev_dev_android-r1/zone_4_11-04-24_19_12_2026_dev_dev_android.dz" Version="2.8.5" Active="1" Update="1" />
+        <Bundle Name="ZONE_5" ReleaseDate="2612191104" Url="https://github.com/leonitis1319-eng/xzabai-sf2-content/releases/download/sf2-2.8.5-dev_dev_android-r1/zone_5_11-04-24_19_12_2026_dev_dev_android.dz" Version="2.8.5" Active="1" Update="1" />
+        <Bundle Name="ZONE_6" ReleaseDate="2612191104" Url="https://github.com/leonitis1319-eng/xzabai-sf2-content/releases/download/sf2-2.8.5-dev_dev_android-r1/zone_6_11-04-24_19_12_2026_dev_dev_android.dz" Version="2.8.5" Active="1" Update="1" />
+        <Bundle Name="ZONE_IM" ReleaseDate="2612191104" Url="https://github.com/leonitis1319-eng/xzabai-sf2-content/releases/download/sf2-2.8.5-dev_dev_android-r1/zone_im_11-04-24_19_12_2026_dev_dev_android.dz" Version="2.8.5" Active="1" Update="1" />
+        <Bundle Name="ZONE_7" ReleaseDate="2612191104" Url="https://github.com/leonitis1319-eng/xzabai-sf2-content/releases/download/sf2-2.8.5-dev_dev_android-r1/zone_7_11-04-24_19_12_2026_dev_dev_android.dz" Version="2.8.5" Active="1" Update="1" />
+        <Bundle Name="ZONE_7_2" ReleaseDate="2612191104" Url="https://github.com/leonitis1319-eng/xzabai-sf2-content/releases/download/sf2-2.8.5-dev_dev_android-r1/zone_7_2_11-04-24_19_12_2026_dev_dev_android.dz" Version="2.8.5" Active="1" Update="1" />
+        <Bundle Name="ZONE_7_3" ReleaseDate="2612191104" Url="https://github.com/leonitis1319-eng/xzabai-sf2-content/releases/download/sf2-2.8.5-dev_dev_android-r1/zone_7_3_11-04-24_19_12_2026_dev_dev_android.dz" Version="2.8.5" Active="1" Update="1" />
+        <Bundle Name="ZONE_RAID" ReleaseDate="2612191104" Url="https://github.com/leonitis1319-eng/xzabai-sf2-content/releases/download/sf2-2.8.5-dev_dev_android-r1/zone_raid_11-04-24_19_12_2026_dev_dev_android.dz" Version="2.8.5" Active="1" Update="1" />
+        <Bundle Name="CLANS" ReleaseDate="2612191104" Url="https://github.com/leonitis1319-eng/xzabai-sf2-content/releases/download/sf2-2.8.5-dev_dev_android-r1/clans_11-04-24_19_12_2026_dev_dev_android.dz" Version="2.8.5" Active="1" Update="1" />
+        <Bundle Name="MODELS" ReleaseDate="2612191104" Url="https://github.com/leonitis1319-eng/xzabai-sf2-content/releases/download/sf2-2.8.5-dev_dev_android-r1/models_11-04-24_19_12_2026_dev_dev_android.dz" Version="2.8.5" Active="1" Update="1" />
+        <Bundle Name="VERSIONAL_CONFIGS" ReleaseDate="2612191104" Url="https://github.com/leonitis1319-eng/xzabai-sf2-content/releases/download/sf2-2.8.5-dev_dev_android-r1/versional_configs_11-04-24_19_12_2026_dev_dev_android.dz" Version="2.8.5" Active="1" Update="1" />
+    </Bundles>
+    <Requires>
+        <Require Name="ZONE_1" />
+        <Require Name="ZONE_2" />
+        <Require Name="ZONE_3" />
+        <Require Name="ZONE_4" />
+        <Require Name="ZONE_5" />
+        <Require Name="ZONE_6" />
+        <Require Name="ZONE_IM" />
+        <Require Name="ZONE_7" />
+        <Require Name="ZONE_7_2" />
+        <Require Name="ZONE_7_3" />
+        <Require Name="ZONE_RAID" />
+        <Require Name="MODELS" />
+        <Require Name="CLANS" />
+        <Require Name="VERSIONAL_CONFIGS" />
+    </Requires>
+</Catalogs>
